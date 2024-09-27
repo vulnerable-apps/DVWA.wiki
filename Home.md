@@ -30,7 +30,7 @@ services:
     restart: always
 
   db:
-    image: docker.io/library/mariadb:10
+    image: insecureapps/dvwa-mysql:latest
     environment:
       - MYSQL_ROOT_PASSWORD=dvwa
       - MYSQL_DATABASE=dvwa
