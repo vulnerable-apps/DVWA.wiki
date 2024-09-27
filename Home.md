@@ -17,11 +17,6 @@ volumes:
   dvwa:
 
 
-networks:
-  nv-zap:
-    external: true
-
-
 services:
   dvwa:
     container_name: dvwa
