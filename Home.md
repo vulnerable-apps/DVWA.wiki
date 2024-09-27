@@ -1,4 +1,4 @@
-Welcome to the DVWA wiki!
+Building the docker image:
 
 ```bash
 docker build -f Dockerfile -t insecureapps/dvwa-unauth:latest .
