@@ -16,7 +16,6 @@ Then you can launch from docker compose like this:
 volumes:
   dvwa:
 
-
 services:
   dvwa:
     container_name: dvwa
